@@ -1,0 +1,8 @@
+.env
+supadata.txt
+node_modules/
+.venv/
+.local/
+.models/
+data/
+.impeccable/
